@@ -79,6 +79,7 @@ Postdoctoral scholar specializing in epigenetics, bioinformatics, and multi-omic
 - **Developing proficiency**: SAS, Python, Snakemake
 - **Communication**: Strong oral and written communication skills
 - **Laboratory methods**: DNA isolation (cell-free DNA, saliva, buffy coat, newborn dried blood spots), designing primers, and performing PCR
+- **High-Performance Computing**: SLURM (batch and array jobs), pixi and conda environment management, rsync data transfer, Google Cloud (storage, analysis, file transfer)
 - **Team Work**: Collaboration, Interpersonal skills
 - **Problem Solving**
 - **Clinical background**: Medical degree and postgraduate training in family medicine
@@ -121,22 +122,13 @@ Postdoctoral scholar specializing in epigenetics, bioinformatics, and multi-omic
 - **Pediatrics**: Visited inpatients and discussed treatment plans with attending physician, observed vaccine administration, and monitored developmental milestones. 
 
 ### **Summer Medical Internship**
-**Parirenyatwa Group of Hospitals, University of Zimbabwe, Harare, Zimbabwe** | *May 2017 - August 2017*     
+**Parirenyatwa Group of Hospitals, University of Zimbabwe, Harare, Zimbabwe** | *May 2017 - August 2017* | *May 2016 - August 2016*      
 
 - Monthly rotations in Surgery, Obstetrics and Gynecology, Pediatrics, and Internal Medicine.          
 - **Internal Medicine**: Performed ward rounds, diagnostics, and outpatient care.            
 - **Surgery**: Focused on pre- and post-surgical care.            
 - **Obstetrics and Gynecology**: Assisted in surgeries, including C-sections and hysterectomies, and provided prenatal care.          
 - **Pediatrics**: Visited  inpatients and discussed treatment plans with the attending physician, observed vaccine administrations, and monitored developmental milestones.        
-
-### **Summer Medical Internship**
-**Parirenyatwa Group of Hospitals, University of Zimbabwe, Harare, Zimbabwe** | *May 2016 - August 2016*           
-
-- Monthly rotations in Surgery, Obstetrics and Gynecology, Pediatrics, and Internal Medicine.            
-- **Internal Medicine**: Performed ward rounds, diagnostics, and outpatient care.                       
-- **Surgery**: Focused on pre- and post-surgical care.                      
-- **Obstetrics and Gynecology**: Assisted in surgeries, including C-sections and hysterectomies, and provided prenatal care.                 
-- **Pediatrics**: Visited inpatients and discussed treatment plans with the attending physician, observed vaccine administration, and monitored developmental milestones.           
 
 
 
