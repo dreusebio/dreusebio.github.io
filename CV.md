@@ -47,7 +47,7 @@ html body h3 {
 
 ## George Eusebio Kuodza  
 *Postdoctoral Scholar in Epigenetics*  
-[LinkedIn](https://www.linkedin.com/in/george-eusebio-kuodza-89178314b/) | [GitHub](https://github.com/dreusebio) | [Website](https://dreusebio.github.io/)  
+[Google Scholar](https://scholar.google.com/citations?user=hs_xRRIAAAAJ&hl=en&oi=ao) | [LinkedIn](https://www.linkedin.com/in/george-eusebio-kuodza-89178314b/) | [GitHub](https://github.com/dreusebio) | [ORCID](https://orcid.org/0000-0003-4889-0172) | [Website](https://dreusebio.github.io/)  
 **Email**: gekuodza@health.ucdavis.edu | **Phone**: 530-220-4085  
 
 
@@ -57,8 +57,24 @@ Postdoctoral scholar specializing in epigenetics, bioinformatics, and multi-omic
 
 
 
+## **Education**
+- **Master of Advanced Study in Clinical Research**   
+  University of California, Davis, CA, USA *GPA: 3.46*  | *June 2023 - June 2025*
+
+- **Doctoral Studies in Family Medicine**  
+  Uzhhorod National University, Uzhhorod, Ukraine | July 2021–February 2022  
+  *Program discontinued following the outbreak of war in Ukraine; degree not completed.*
+  
+- **General Practice - Family Medicine (Residency)**  
+  Uzhhorod National University, Uzhhorod, Ukraine | *July 2019 - July 2021*
+
+- **Medical Doctor**  
+  Uzhhorod National University,Uzhhorod, Ukraine  *GPA: 3.658*  | *September 2013 - June 2019*
+
+
+
 ## **Key Skills**
-- **Bioinformatics**: R, Bash, Git/GitHub, WGBS, DNA methylation analysis (Whole Genome Bisulfite Sequencing), Oxford Nanopore sequencing(Phasing, methylation calling), lipidomics
+- **Bioinformatics**: R, Bash, Git/GitHub, WGBS, DNA methylation analysis (Whole Genome Bisulfite Sequencing), Oxford Nanopore sequencing (Phasing, methylation calling), lipidomics
 - **Statistical Analysis**: Statistical Modeling (linear, logistic, generalized linear models, and ANOVA), Machine Learning (random forest, PLS-DA, and SVM), and Network and Correlation Analysis
 - **Developing proficiency**: SAS, Python, Snakemake
 - **Communication**: Strong oral and written communication skills
@@ -72,7 +88,7 @@ Postdoctoral scholar specializing in epigenetics, bioinformatics, and multi-omic
 ## **Professional Experience**
 
 ### **Postdoctoral Scholar**  
-**University of California, Davis, CA, USA** | *July 2022 – Present*.              
+**University of California, Davis, CA, USA** | *July 2022 – Present*              
 
 - Researching epigenetics, focusing on DNA methylation in neurodevelopmental disorders, obesity, and  breast cancer. 
 - Published and presented findings at national and international conferences.       
@@ -96,7 +112,7 @@ Postdoctoral scholar specializing in epigenetics, bioinformatics, and multi-omic
 - Assisted physicians during examinations and participated in treatment planning. 
 
 ### **Final Year Medical Internship**  
-**Transcarpathian Regional Hospital, Uzhhorod, Ukraine** | *September 2018 – July 2019*.                
+**Transcarpathian Regional Hospital, Uzhhorod, Ukraine** | *September 2018 – July 2019*                
 
 - 3 Month Rotations in Surgery, Obstetrics and Gynecology, Pediatrics, and Internal Medicine.   
 - **Internal Medicine**: Performed ward rounds, diagnostics, and outpatient care.   
@@ -105,7 +121,7 @@ Postdoctoral scholar specializing in epigenetics, bioinformatics, and multi-omic
 - **Pediatrics**: Visited inpatients and discussed treatment plans with attending physician, observed vaccine administration, and monitored developmental milestones. 
 
 ### **Summer Medical Internship**
-**Parirenyatwa Group of Hospitals, University of Zimbabwe, Harare, Zimbabwe** | *May 2017 - August 2017*.     
+**Parirenyatwa Group of Hospitals, University of Zimbabwe, Harare, Zimbabwe** | *May 2017 - August 2017*     
 
 - Monthly rotations in Surgery, Obstetrics and Gynecology, Pediatrics, and Internal Medicine.          
 - **Internal Medicine**: Performed ward rounds, diagnostics, and outpatient care.            
@@ -114,29 +130,13 @@ Postdoctoral scholar specializing in epigenetics, bioinformatics, and multi-omic
 - **Pediatrics**: Visited  inpatients and discussed treatment plans with the attending physician, observed vaccine administrations, and monitored developmental milestones.        
 
 ### **Summer Medical Internship**
-**Parirenyatwa Group of Hospitals, University of Zimbabwe, Harare, Zimbabwe** | *May 2016 - August 2016*.           
+**Parirenyatwa Group of Hospitals, University of Zimbabwe, Harare, Zimbabwe** | *May 2016 - August 2016*           
 
 - Monthly rotations in Surgery, Obstetrics and Gynecology, Pediatrics, and Internal Medicine.            
 - **Internal Medicine**: Performed ward rounds, diagnostics, and outpatient care.                       
 - **Surgery**: Focused on pre- and post-surgical care.                      
 - **Obstetrics and Gynecology**: Assisted in surgeries, including C-sections and hysterectomies, and provided prenatal care.                 
 - **Pediatrics**: Visited inpatients and discussed treatment plans with the attending physician, observed vaccine administration, and monitored developmental milestones.           
-
-
-
-## **Education**
-- **Master of Advanced Study in Clinical Research**   
-  University of California, Davis, CA, USA *GPA: 3.46*  | *June 2023 - June 2025*
-
-- **Doctoral Studies in Family Medicine**  
-  Uzhhorod National University, Uzhhorod, Ukraine | July 2021–February 2022  
-  *Program discontinued following the outbreak of war in Ukraine; degree not completed.*
-  
-- **General Practice - Family Medicine (Residency)**  
-  Uzhhorod National University, Uzhhorod, Ukraine | *July 2019 - July 2021*
-
-- **Medical Doctor**  
-  Uzhhorod National University,Uzhhorod, Ukraine  *GPA: 3.658*  | *September 2013 - June 2019*
 
 
 
@@ -185,7 +185,7 @@ Postdoctoral scholar specializing in epigenetics, bioinformatics, and multi-omic
 
 1. **Kuodza GE**, Keeton VF, Williams LA, Kawai R, Mendiola AJP, Torres CG, Smith PM, Phipps JE, Castro-Alvarez S, Gilliland PD, Rodriguez ML, Carbajal KA, Vo IC, Patrikeyeva A, LaSalle JM, Simmons LA. Exploring cardiometabolic markers in adverse pregnancy outcomes: insights from the GROWell study. npj Womens Health. 2026 Jul 22. doi: 10.1038/s44294-026-00158-3. Available from: [https://www.nature.com/articles/s44294-026-00158-3](https://www.nature.com/articles/s44294-026-00158-3)
 
-1. Mouat JS, Krigbaum NY, Hakam S, Thrall E, **Kuodza GE**, Mellis J, Yasui DH, Cirillo PM, Ludena Y, Schmidt RJ, La Merrill MA, Hertz-Picciotto I, Cohn BA, LaSalle JM. Sex-specific DNA methylation signatures of autism spectrum disorder from whole genome bisulfite sequencing of newborn blood. *Biol Sex Differ*. 2025 Apr 30;16(1):30. doi: 10.1186/s13293-025-00712-9. PMID: 39026708; PMCID: PMC11257592. Available from: [https://bsd.biomedcentral.com/articles/10.1186/s13293-025-00712-9](https://bsd.biomedcentral.com/articles/10.1186/s13293-025-00712-9)
+1. Mouat JS, Krigbaum NY, Hakam S, Thrall E, **Kuodza GE**, Mellis J, Yasui DH, Cirillo PM, Ludena Y, Schmidt RJ, La Merrill MA, Hertz-Picciotto I, Cohn BA, LaSalle JM. Sex-specific DNA methylation signatures of autism spectrum disorder from whole genome bisulfite sequencing of newborn blood. *Biol Sex Differ*. 2025 Apr 30;16(1):30. doi: 10.1186/s13293-025-00712-9. PMID: 40307894; PMCID: PMC12042393. Available from: [https://bsd.biomedcentral.com/articles/10.1186/s13293-025-00712-9](https://bsd.biomedcentral.com/articles/10.1186/s13293-025-00712-9)
 
 1. **Kuodza GE**, Kawai R, LaSalle JM. Intercontinental insights into autism spectrum disorder: a synthesis of environmental influences and DNA methylation. *Environ Epigenetics* [Internet]. 2024 Dec 19 [cited 2024 Dec 23];10(1):dvae023. Available from: [https://academic.oup.com/eep/article/doi/10.1093/eep/dvae023/7884223](https://academic.oup.com/eep/article/doi/10.1093/eep/dvae023/7884223)
 
@@ -200,21 +200,21 @@ Postdoctoral scholar specializing in epigenetics, bioinformatics, and multi-omic
 1. **Kuodza G**, Kolesnyk A, Kolesnyk P, Matyukha L. Who Wants to be a Family Doctor in Ukraine? An Opinion Survey among Senior Undergraduate Students. *Recipe* [Internet]. 2020 Jul 21 [cited 2024 Dec 23];(2–3):248–57. Available from: [https://recipe.recipe.by/ru/?editions=2020-tom-23-n-2-3&group_id=item_0&article_id=line_7](https://recipe.recipe.by/ru/?editions=2020-tom-23-n-2-3&group_id=item_0&article_id=line_7)
 
 ### **Abstracts**
-1. Kuodza GE, Krigbaum NY, Abuel JE, Tomatsu Y, Hamamoto Y, Kramer ML, Cirillo PM, Cohn BA, LaSalle JM. Multigenerational DNA methylation signatures in daughters and granddaughters associated with breast cancer risk and grandparental exposures. 10th Annual Meeting of the Developmental Origins of Health and Disease (DOHaD) Society [Abstract]. 2026 Jul 8–10. Available from: [Abstract](https://acrobat.adobe.com/id/urn:aaid:sc:VA6C2:270a1f69-5ad9-4fe8-8518-4ac67a2c079f)
+1. Kuodza GE, Krigbaum NY, Abuel JE, Tomatsu Y, Hamamoto Y, Kramer ML, Cirillo PM, Cohn BA, LaSalle JM. Multigenerational DNA methylation signatures in daughters and granddaughters associated with breast cancer risk and grandparental exposures. 10th Annual Meeting of the Developmental Origins of Health and Disease (DOHaD) Society [Abstract]. 2026 Jul 8–10. Available from: [https://acrobat.adobe.com/id/urn:aaid:sc:VA6C2:270a1f69-5ad9-4fe8-8518-4ac67a2c079f](https://acrobat.adobe.com/id/urn:aaid:sc:VA6C2:270a1f69-5ad9-4fe8-8518-4ac67a2c079f)
 
-1. **Kuodza GE**, Phipps JE, Keeton VF, Williams LA, Kawai R, Mendiola AJP, Torres CG, Smith PM, Castro-Alvarez S, Gilliland PD, Carbajal KA, Vo IC, Patrikeyeva A, Rodriguez ML, LaSalle JM, Simmons LA. A multi-omic approach to understanding adverse pregnancy outcomes and postpartum weight retention: insights from the GROWell study. *Journal of Clinical and Translational Science* [Internet]. 2026 [cited 2026 Aug 28];10(S1):109. Available from: [https://doi.org/10.1017/cts.2026.10511](https://doi.org/10.1017/cts.2026.10511)
+1. **Kuodza GE**, Phipps JE, Keeton VF, Williams LA, Kawai R, Mendiola AJP, Torres CG, Smith PM, Castro-Alvarez S, Gilliland PD, Carbajal KA, Vo IC, Patrikeyeva A, Rodriguez ML, LaSalle JM, Simmons LA. A multi-omic approach to understanding adverse pregnancy outcomes and postpartum weight retention: insights from the GROWell study. *Journal of Clinical and Translational Science* [Internet]. 2026 [cited 2026 Aug 28];10(S1):109. Available from:  [https://doi.org/10.1017/cts.2026.10511](https://doi.org/10.1017/cts.2026.10511)
 
-1. **Kuodza GE**, Kawai R, Rodriguez YJL, Mouat JS, Hakam SM, Sullivan TN, Haghani V, Bennett DH, Hertz-Picciotto I, LaSalle JM. Multigenerational effects of environmental exposures on DNA methylation in newborn dried blood spots from autism and typically developing children. 12th Annual UC Davis Human Genomics Symposium [Abstract]. 2025 Nov 21. Available from: [Abstract](https://drive.google.com/file/d/1nPJtI5urPihPMZwLNVvA-vz0qRn4SVeE/view)
+1. **Kuodza GE**, Kawai R, Rodriguez YJL, Mouat JS, Hakam SM, Sullivan TN, Haghani V, Bennett DH, Hertz-Picciotto I, LaSalle JM. Multigenerational effects of environmental exposures on DNA methylation in newborn dried blood spots from autism and typically developing children. 12th Annual UC Davis Human Genomics Symposium [Abstract]. 2025 Nov 21. Available from: [https://drive.google.com/file/d/1nPJtI5urPihPMZwLNVvA-vz0qRn4SVeE/view](https://drive.google.com/file/d/1nPJtI5urPihPMZwLNVvA-vz0qRn4SVeE/view)
 
-1.  **Kuodza GE**, Phipps JE, Williams LA, Kawai R, Mendiola AJP, Smith PM, Castro-Alvarez S, Gilliland PD, Carbajal KA, Vo IC, Patrikeyeva A, Rodriguez ML, LaSalle JM, Simmons LA. Exploring cardiometabolic markers in adverse pregnancy outcomes: insights from the GROWell study. UC Davis Postdoctoral Symposium [Abstract]. 2025 Aug 12. Available from:[https://escholarship.org/uc/item/7d64w19s](https://escholarship.org/uc/item/7d64w19s)
+1.  **Kuodza GE**, Phipps JE, Williams LA, Kawai R, Mendiola AJP, Smith PM, Castro-Alvarez S, Gilliland PD, Carbajal KA, Vo IC, Patrikeyeva A, Rodriguez ML, LaSalle JM, Simmons LA. Exploring cardiometabolic markers in adverse pregnancy outcomes: insights from the GROWell study. UC Davis Postdoctoral Symposium [Abstract]. 2025 Aug 12. Available from: [https://escholarship.org/uc/item/7d64w19s](https://escholarship.org/uc/item/7d64w19s)
    
-1. **Kuodza GE**, Mouat JS, Krigbaum NY, Haghani V, Thrall EG, Kawai R, Hakam SM, Ludena YJ, Sullivan TN, Mendiola AP, Yasui DH, Tran TA, Sharifi O, Humphries AL, Torres CG, Bennett DH, Schmidt RJ, La Merrill MA, Cirillo PM, Hertz-Picciotto I, Cohn B, LaSalle JM. Newborn Blood DNA Methylation Correlates Likelihood of Autism Spectrum Disorders with Grandparental Age, Alcohol Intake, and Cigarette Smoking. International Society for Autism Research (INSAR) Annual Meeting Abstracts [Internet]. 2025 [cited 2025 Aug 2]. Available from: [https://cdn.ymaws.com/www.autism-insar.org/resource/resmgr/2025_annual_meeting/2025_INSAR_Abstract_Book_Sea.pdf](https://cdn.ymaws.com/www.autism-insar.org/resource/resmgr/2025_annual_meeting/2025_INSAR_Abstract_Book_Sea.pdf)
+1. **Kuodza GE**, Mouat JS, Krigbaum NY, Haghani V, Thrall EG, Kawai R, Hakam SM, Ludena YJ, Sullivan TN, Mendiola AP, Yasui DH, Tran TA, Sharifi O, Humphries AL, Torres CG, Bennett DH, Schmidt RJ, La Merrill MA, Cirillo PM, Hertz-Picciotto I, Cohn B, LaSalle JM. Newborn Blood DNA Methylation Correlates Likelihood of Autism Spectrum Disorders with Grandparental Age, Alcohol Intake, and Cigarette Smoking. International Society for Autism Research (INSAR) Annual Meeting Abstracts [Internet]. 2025 [cited 2025 Aug 2]. Available from:  [https://cdn.ymaws.com/www.autism-insar.org/resource/resmgr/2025_annual_meeting/2025_INSAR_Abstract_Book_Sea.pdf](https://cdn.ymaws.com/www.autism-insar.org/resource/resmgr/2025_annual_meeting/2025_INSAR_Abstract_Book_Sea.pdf)
 
 1. **Kuodza GE**, McGinty SP, Yang H, Kawai R, Soto DC, Mouat JS, Williams LA, Yasui DH, Dennis MY, LaSalle JM. Genotyping a Structural Variant Linked to Increased Autism Risk in an ASD Cohort. Human Genetics Society (HGS) 2024 Annual Meeting Abstracts. 2024  [cited 2025 Aug 2]. (No URL available)
 
 1. Kalami J, **Kuodza GE**, Nyamari MN, Goita MK, Osata S, Ifeoluwa OH, Olaitan A. Integrated Analysis of Genetic Variation, Gene Expression and Methylation Changes Uncovers Molecular Alterations in Temporal Lobe Epilepsy. *American Society of Human Genetics 2024 Annual Meeting Poster Abstracts* [Internet]. 2024 [cited 2024 Dec 23]. Available from: [https://www.ashg.org/wp-content/uploads/2024/10/ASHG2024-PosterAbstracts.pdf](https://www.ashg.org/wp-content/uploads/2024/10/ASHG2024-PosterAbstracts.pdf)
 
-1. **Kuodza GE**, Kawai R, Rodriguez YJL, Mouat JS, Hakam SM, Sullivan TN, Torvick CR, Bennett DH, Hertz-Picciotto I, LaSalle JM. Multigenerational impacts on DNA methylation signatures in autism spectrum disorder. *Journal of Clinical and Translational Science* [Internet]. 2024 [cited 2024 Dec 23];8(S1):169. Available from: [https://doi.org/10.1017/cts.2024.486](https://doi.org/10.1017/cts.2024.486)
+1. **Kuodza GE**, Kawai R, Rodriguez YJL, Mouat JS, Hakam SM, Sullivan TN, Torvick CR, Bennett DH, Hertz-Picciotto I, LaSalle JM. Multigenerational impacts on DNA methylation signatures in autism spectrum disorder. *Journal of Clinical and Translational Science* [Internet]. 2024 [cited 2024 Dec 23];8(S1):169. Available from:  [https://doi.org/10.1017/cts.2024.486](https://doi.org/10.1017/cts.2024.486)
 
 1. **Kuodza GE**, Ludena YJ, Mouat JS, Hakam SM, Kawai R, Sullivan TN, Torvick CR, Bennett DH, Hertz-Picciotto I, LaSalle JM. Multigenerational impact on DNA methylation signatures in autism spectrum disorder. *ASHG Conference Abstracts* [Internet]. 2023 [cited 2024 Dec 23]. Available from: [https://www.ashg.org/wp-content/uploads/2023/10/ASHG2023-PosterAbstracts.pdf](https://www.ashg.org/wp-content/uploads/2023/10/ASHG2023-PosterAbstracts.pdf)
 
@@ -224,25 +224,25 @@ Postdoctoral scholar specializing in epigenetics, bioinformatics, and multi-omic
 
 1. Kolesnyk P, Bayen S, Shushman I, Kolesnyk A, **Kuodza G**, Klemenc-Ketič Z, Frese T. Peer-elaboration, and ranking of core values in general practice in post-Soviet Ukraine. *EGPRN Conference Abstracts* [Internet]. 2021 [cited 2024 Dec 23]. Available from: [https://www.egprn.org/profile/a8aee801-f4e3-4422-839e-5798c0b21ed1/Pavlo-Kolesnyk](https://www.egprn.org/profile/a8aee801-f4e3-4422-839e-5798c0b21ed1/Pavlo-Kolesnyk)
 
-1. **Kuodza G**, Mykyta I, Kolesnyk P. Ways of avoiding self-diagnosis among Ukrainian patients. *WONCA Europe Conference Abstracts* [Internet]. 2020 [cited 2024 Dec 23]. Available from: [https://www.woncaeurope.org/file/19c9f9dc-fa5e-428e-997c-37671a6174a0/WONCA%20Berlin_Book%20of%20Abstracts_Index](https://www.woncaeurope.org/file/19c9f9dc-fa5e-428e-997c-37671a6174a0/WONCA%20Berlin_Book%20of%20Abstracts_Index)
+1. **Kuodza G**, Mykyta I, Kolesnyk P. Ways of avoiding self-diagnosis among Ukrainian patients. *WONCA Europe Conference Abstracts* [Internet]. 2020 [cited 2024 Dec 23]. Available from:  [https://www.woncaeurope.org/file/19c9f9dc-fa5e-428e-997c-37671a6174a0/WONCA%20Berlin_Book%20of%20Abstracts_Index](https://www.woncaeurope.org/file/19c9f9dc-fa5e-428e-997c-37671a6174a0/WONCA%20Berlin_Book%20of%20Abstracts_Index)
 
 1. **Kuodza G**, Kolesnyk P, Kolesnyk A. The perception of Family Medicine among foreign undergraduates and Ukrainian students of Uzhgorod National University. *ABC Course for Young Scientists*. 2019.
 
 1. **Kuodza G**, Kolesnyk P, Kolesnyk A. The perception of Family Medicine among foreign undergraduates of Uzhgorod National University. *Ukrainian Association of Family Doctors Conference*. 2019.
 
-1. **Kuodza G**, Kolesnyk P, Kolesnyk A. The perception of Family Medicine among foreign undergraduates of Uzhgorod National University. *WONCA Conference of Family Doctors* [Internet]. 2019. Available from:[https://www.woncaeurope.org/file/4ee6ac9b-2db4-4ad8-9ecd-75b7299abd7e/Book-of-abstracts-wonca-europe-bratislava.pdf](https://www.woncaeurope.org/file/4ee6ac9b-2db4-4ad8-9ecd-75b7299abd7e/Book-of-abstracts-wonca-europe-bratislava.pdf)
+1. **Kuodza G**, Kolesnyk P, Kolesnyk A. The perception of Family Medicine among foreign undergraduates of Uzhgorod National University. *WONCA Conference of Family Doctors* [Internet]. 2019. Available from: [https://www.woncaeurope.org/file/4ee6ac9b-2db4-4ad8-9ecd-75b7299abd7e/Book-of-abstracts-wonca-europe-bratislava.pdf](https://www.woncaeurope.org/file/4ee6ac9b-2db4-4ad8-9ecd-75b7299abd7e/Book-of-abstracts-wonca-europe-bratislava.pdf)
 
-1. **Kuodza G**, Kolesnyk P, Kolesnyk A. The perception of Family Medicine among foreign undergraduates of Uzhgorod National University. *UMESCO Conference Abstracts* [Internet]. 2019. Available from:[https://umesco.info/files/UMeSCo_2019.pdf](https://umesco.info/files/UMeSCo_2019.pdf)
+1. **Kuodza G**, Kolesnyk P, Kolesnyk A. The perception of Family Medicine among foreign undergraduates of Uzhgorod National University. *UMESCO Conference Abstracts* [Internet]. 2019. Available from: [https://umesco.info/files/UMeSCo_2019.pdf](https://umesco.info/files/UMeSCo_2019.pdf)
 
-1. **Kuodza G**, Ternushak T. Risk of developing atrial fibrillation and ventricular arrhythmias in patients with COPD. *UMESCO Conference Abstracts* [Internet]. 2019.Available from:[https://umesco.info/files/UMeSCo_2019.pdf](https://umesco.info/files/UMeSCo_2019.pdf)
+1. **Kuodza G**, Ternushak T. Risk of developing atrial fibrillation and ventricular arrhythmias in patients with COPD. *UMESCO Conference Abstracts* [Internet]. 2019.Available from: [https://umesco.info/files/UMeSCo_2019.pdf](https://umesco.info/files/UMeSCo_2019.pdf)
 
-1. **Kuodza G**, Ternushak T. Cardiac arrhythmias in patients with COPD. *XVI International Scientific Conference* [Internet]. 2019. Available from:[https://medicine.karazin.ua/resources/1fbebf03bf9e202c77b2bab55ede5d52.pdf](https://medicine.karazin.ua/resources/1fbebf03bf9e202c77b2bab55ede5d52.pdf)
+1. **Kuodza G**, Ternushak T. Cardiac arrhythmias in patients with COPD. *XVI International Scientific Conference* [Internet]. 2019. Available from: [https://medicine.karazin.ua/resources/1fbebf03bf9e202c77b2bab55ede5d52.pdf](https://medicine.karazin.ua/resources/1fbebf03bf9e202c77b2bab55ede5d52.pdf)
 
-1. **Kuodza G**. Factors Affecting Choice of Family Medicine Among Undergraduates. *XVI International Scientific Conference* [Internet]. 2019. Available from:[https://medicine.karazin.ua/resources/1fbebf03bf9e202c77b2bab55ede5d52.pdf](https://medicine.karazin.ua/resources/1fbebf03bf9e202c77b2bab55ede5d52.pdf)
+1. **Kuodza G**. Factors Affecting Choice of Family Medicine Among Undergraduates. *XVI International Scientific Conference* [Internet]. 2019. Available from: [https://medicine.karazin.ua/resources/1fbebf03bf9e202c77b2bab55ede5d52.pdf](https://medicine.karazin.ua/resources/1fbebf03bf9e202c77b2bab55ede5d52.pdf)
 
-1. **Kuodza G**. Risk Factors For Atherosclerosis In Patients with COPD. *UMESCO Conference Abstracts* [Internet]. 2018. Available from:[https://umesco.info/files/UMeSCo_2018.pdf](https://umesco.info/files/UMeSCo_2018.pdf)
+1. **Kuodza G**. Risk Factors For Atherosclerosis In Patients with COPD. *UMESCO Conference Abstracts* [Internet]. 2018. Available from: [https://umesco.info/files/UMeSCo_2018.pdf](https://umesco.info/files/UMeSCo_2018.pdf)
 
-1. Narayanaswamy H, Gomo NE, **Kuodza G**, Essel K. Sanitary state and nosocomial infections of Regional Hospital named after A. Novak. *UMESCO Conference Abstracts* [Internet]. 2015 [cited 2026 Aug 28]. Available from: [Abstract](https://docs.google.com/document/d/11TNYDwGztbyhvC3IR46DwS013xH5WOLJ/edit)
+1. Narayanaswamy H, Gomo NE, **Kuodza G**, Essel K. Sanitary state and nosocomial infections of Regional Hospital named after A. Novak. *UMESCO Conference Abstracts* [Internet]. 2015 [cited 2026 Aug 28]. Available from:  [https://docs.google.com/document/d/11TNYDwGztbyhvC3IR46DwS013xH5WOLJ/edit](https://docs.google.com/document/d/11TNYDwGztbyhvC3IR46DwS013xH5WOLJ/edit)
 
 
 
@@ -317,7 +317,7 @@ Postdoctoral scholar specializing in epigenetics, bioinformatics, and multi-omic
 
 1. Member, Developmental Origins of Health and Disease (DOHaD) Society | *July 2026 - Present*
 1. Member, Sigma Xi, The Scientific Research Honor Society | *June 2025 - June 2026*
-1. Member, Epigenetic Society (IGES) | *March 2025 - Present*
+1. Member, Epigenetic Society | *March 2025 - Present*
 1. Member, International Society for Autism Research (INSAR) | *October 2024 - December 2025*
 1. Member, International Genetic Epidemiology Society (IGES) | *November 2024 - December 2024*
 1. Member, Association of Clinical and Translational Science (ACTS) | *April 2024 - Present*
@@ -331,7 +331,7 @@ Postdoctoral scholar specializing in epigenetics, bioinformatics, and multi-omic
 
 ## **Media / News Coverage**
 1. **TV Ungvar Interview** – *Uzhhorod National University and International Collaboration*  
-   Featured in a televised segment by TV Ungvar, highlighting Uzhhorod National University's efforts in advancing international collaborations. At the time, I was a PhD student in Family Medicine.  
+   Featured in a televised segment by TV Ungvar, highlighting Uzhhorod National University's efforts in advancing international collaborations. At the time, I was a first-year PhD student in Family Medicine.  
    – **Appearance timestamps:** 1:27–2:02 and 8:30–9:00  
    – **Watch the full interview:** [YouTube – TV Ungvar](https://www.youtube.com/watch?v=mMi0e8vTMcA&list=PLUmypCef-jpKMwutK9LwMk449ZzUEP8_Z&ab_channel=Tv21%D0%A3%D0%BD%D0%B3%D0%B2%D0%B0%D1%80)
 
