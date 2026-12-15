@@ -53,16 +53,16 @@ html body h3 {
 
 
 ## **Professional Summary**
-Postdoctoral scholar specializing in epigenetics, bioinformatics, and multi-omic analysis at the University of California, Davis. Experienced in whole-genome bisulfite sequencing, DNA methylation analysis, whole-genome and long-read sequencing, lipidomics, and statistical modeling. Research focuses on autism spectrum disorder, pregnancy outcomes, breast cancer risk, occupational exposures, and multigenerational health.
+Postdoctoral scholar specializing in epigenetics, bioinformatics, and multi-omic analysis at the University of California, Davis. Experienced in whole-genome bisulfite sequencing, DNA methylation analysis, long-read sequencing, lipidomics, and statistical modeling. Research focuses on autism spectrum disorder, maternal obesity, adverse pregnancy outcomes, breast cancer risk, occupational exposures, firefighter cancer risk and multigenerational health.
 
 
 
 ## **Key Skills**
-- **Bioinformatics**: R, Bash, Git/GitHub, WGBS, DNA methylation analysis (Whole Genome Bisulfite Sequencing), WGS variant calling, Oxford Nanopore sequencing(Phasing, methylation calling), lipidomics, WGCNA and network analysis
+- **Bioinformatics**: R, Bash, Git/GitHub, WGBS, DNA methylation analysis (Whole Genome Bisulfite Sequencing), Oxford Nanopore sequencing(Phasing, methylation calling), lipidomics
 - **Statistical Analysis**: Statistical Modeling (linear, logistic, generalized linear models, and ANOVA), Machine Learning (random forest, PLS-DA, and SVM), and Network and Correlation Analysis
 - **Developing proficiency**: SAS, Python, Snakemake
 - **Communication**: Strong oral and written communication skills
-- **Laboratory methods**: DNA isolation (cell free DNA, saliva, buffy coat, newborn dried blood spots), designing primers, and performing PCR
+- **Laboratory methods**: DNA isolation (cell-free DNA, saliva, buffy coat, newborn dried blood spots), designing primers, and performing PCR
 - **Team Work**: Collaboration, Interpersonal skills
 - **Problem Solving**
 - **Clinical background**: Medical degree and postgraduate training in family medicine
@@ -250,6 +250,7 @@ Postdoctoral scholar specializing in epigenetics, bioinformatics, and multi-omic
 
 ### **Oral**
 
+1. Epigenomics Club, University of California, Davis, CA, USA | *October 2026*
 1. 11th Annual Postdoctoral Research Symposium, University of California, Davis, CA, USA | *April 2026*
 1. 65th Annual Meeting, Society of Toxicology, San Diego, CA, USA | *March 2026*
 1. 12th Annual UC Davis Human Genomics Symposium, University of California, Davis, CA, USA | *November 2025*
@@ -274,6 +275,9 @@ Postdoctoral scholar specializing in epigenetics, bioinformatics, and multi-omic
 
 ### **Poster**
 
+1. Environmental Health Sciences Center's Annual Retreat, University of California, Davis, CA, USA | *October 2026*
+1. Genome Center Halloween Symposium, University of California, Davis, CA, USA | *October 2026*
+1. MIND Institute Poster Session, University of California, Davis, CA, USA | *October 2026*
 1. 10th Annual Meeting of the Developmental Origins of Health and Disease (DOHaD) Society, NC, USA | *July 2026*
 1. Association for Clinical and Translational Science, NV, USA | *April 2026*
 1. Krebs Symposium, University of California, Davis, CA, USA | *April 2025*
@@ -291,6 +295,7 @@ Postdoctoral scholar specializing in epigenetics, bioinformatics, and multi-omic
 
 
 ## **Honors and Awards**
+1. **1st place Poster Presentation, Best Translational Impact on Policy or Clinical Practice** |  Environmental Health Sciences Center's Annual Retreat, University of California, Davis, CA, USA | *October 2026*
 1. **2nd place Oral Presentation** | 10th Annual Postdoctoral Research Symposium, University of California, Davis, CA, USA | *April 2025*
 1. **Barry Wolfe and Jacqueline Crawley Travel Award** | University of California, Davis, CA, USA | *April 2025*
 1. **Travel Award** | International Society of Autism Research (INSAR), Seattle, WA, USA | *April 2025*
@@ -298,7 +303,7 @@ Postdoctoral scholar specializing in epigenetics, bioinformatics, and multi-omic
 1. **3rd place Oral Presentation** | African Society for Bioinformatics and Computational Biology Omic Codeathon, Online | *April 2024*
 1. **Top 3 Finalist at the 3-Minute Thesis Oral Presentation** | Association of Clinical and Translational Science Conference, NV, USA | *April 2024*
 1. **Trainee Pilot Grant for Genotyping an ASD Structural Variant ($10,000)**, Human Genomics Focus Group, University of California, Davis, CA, USA | *June 2023*
-1. **1st place Poster Presentation** | 10th Annual Human Genomics Symposium, University of California, Davis, CA, USA  | *November 2023*  
+1. **1st place Poster Presentation, Best in show with most votes for both Clinical and Translational Impact** | 10th Annual Human Genomics Symposium, University of California, Davis, CA, USA  | *November 2023*  
 1. **Travel Award** | The Whole Scientist Short Course – Jackson Laboratory, CT | *September 2022*  
 1. **Pilot Grant for Lipidomics ($2,000)** | Genome Center, University of California, Davis, CA, USA |   *September 2022*
 1. **1st place Poster Presentation** | Young Scientist Presenters among Family Doctors at the Ukrainian Association of Family Doctors Conference, Kyiv, Ukraine | *June 2019*
@@ -318,7 +323,7 @@ Postdoctoral scholar specializing in epigenetics, bioinformatics, and multi-omic
 1. Member, Association of Clinical and Translational Science (ACTS) | *April 2024 - Present*
 1. Member, American Society of Human Genetics (ASHG) | *May 2023 - December 2024*
 1. Member, Perinatal Origin of Development (POD) Centre, University of California, Davis,  | *September 2022 - Present*
-1. Member, European General Practitioner Research Network (EGRPN) | *February 2022 - Present*
+1. Member, European General Practitioner Research Network (EGRPN) | *February 2022 - February 2026*
 1. Member, European Academy of Teachers (EURACT) | *September 2020 - June 2022*
 1. Member, Örenäs Research Group  | *September 2019 - Present*
 
