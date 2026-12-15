@@ -69,7 +69,8 @@ Postdoctoral scholar specializing in epigenetics, bioinformatics, and multi-omic
   Uzhhorod National University, Uzhhorod, Ukraine | *July 2019 - July 2021*
 
 - **Medical Doctor**  
-  Uzhhorod National University,Uzhhorod, Ukraine  *GPA: 3.658*  | *September 2013 - June 2019*
+  Uzhhorod National University,Uzhhorod, Ukraine | *GPA: 3.658*  | *September 2014 - June 2019*
+  Completed the first year at Luhansk State Medical University, Luhansk, Ukraine; transferred in 2014. | *September 2013 – April 2014*
 
 
 
