@@ -38,3 +38,13 @@ url: "https://dreusebio.github.io"
 plugins:
   - jekyll-feed
   - jekyll-sitemap
+
+defaults:
+  - scope:
+      path: "assets"
+    values:
+      sitemap: false
+  - scope:
+      path: "google96a2ded7260df509.html"
+    values:
+      sitemap: false
