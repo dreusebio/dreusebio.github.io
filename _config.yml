@@ -33,5 +33,8 @@ comments:
 #  disqus_shortname: ""    # see https://disqus.com/
 #  isso_domain: ""         # see https://posativ.org/isso/
 
+url: "https://dreusebio.github.io"
+
 plugins:
- - jekyll-feed
+  - jekyll-feed
+  - jekyll-sitemap
