@@ -1,0 +1,38 @@
+---
+layout: default
+---
+<article>
+  <header>
+    <h1>{{ page.title }}</h1>
+  </header>
+  <div class="tutorial-meta">
+    <span class="series-pill" data-series="{{ page.series | slugify }}">{{ page.series }}</span>
+    {% if page.episode %}<span class="ep-badge">EP{% if page.episode < 10 %}0{% endif %}{{ page.episode }}</span>{% endif %}
+  </div>
+
+  {% capture video_url %}https://www.youtube-nocookie.com/embed/{{ page.video_id }}{% endcapture %}
+  {% include embed.html url=video_url title=page.title %}
+
+  {% if page.chapters %}
+  <h2>Chapters</h2>
+  <ul class="chapters">
+    {% for c in page.chapters %}
+    <li><a href="https://www.youtube.com/watch?v={{ page.video_id }}&amp;t={{ c.seconds }}s">{{ c.time }}</a> {{ c.title }}</li>
+    {% endfor %}
+  </ul>
+  {% endif %}
+
+  {% if page.worksheet %}
+  <div class="worksheet">
+    <h3>Follow-along worksheet</h3>
+    <a class="button" href="{{ page.worksheet | relative_url }}">Download worksheet (PDF)</a>
+    {% if page.answer_key %}<a class="button secondary" href="{{ page.answer_key | relative_url }}">Answer key (PDF)</a>{% endif %}
+  </div>
+  {% endif %}
+
+  {{ content }}
+
+  {% if page.series == "Krok 2" %}
+  <p class="callout">Questions in these worksheets are original and written for study. They are not affiliated with or endorsed by the Krok testing board, and are for educational use only.</p>
+  {% endif %}
+</article>

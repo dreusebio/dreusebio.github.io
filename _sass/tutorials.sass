@@ -1,0 +1,113 @@
+// Tutorial components. Imported last in frame.sass.
+
+@media (prefers-color-scheme: dark)
+  a
+    color: $cyan
+  header a, footer a, aside a
+    color: inherit
+  .more a
+    color: $cyan
+
+.tutorial-meta
+  display: flex
+  flex-wrap: wrap
+  align-items: center
+  gap: .6em
+  margin: 0 0 1em
+
+.series-pill
+  display: inline-block
+  padding: .15em .8em
+  border-radius: 2em
+  font-size: .85em
+  font-weight: 600
+  background: $purple-deep
+  color: #fff
+  &[data-series="biostatistics"]
+    background: $yellow
+    color: $teal-deep
+  &[data-series="bioinformatics"]
+    background: $cyan
+    color: $teal-deep
+  &[data-series="krok-2"]
+    background: $lime
+    color: $teal-deep
+  &[data-series="family-medicine"]
+    background: #FF8FA3
+    color: $teal-deep
+
+.ep-badge
+  display: inline-block
+  padding: .15em .7em
+  border-radius: 2em
+  font-size: .85em
+  font-weight: 600
+  background: $teal
+  color: #fff
+
+.stamp
+  display: inline-block
+  font-size: 1.3em
+  font-weight: 700
+  color: $pink-dark
+  @media (prefers-color-scheme: dark)
+    color: $pink
+
+.callout
+  margin: 1.5em 0
+  padding: .8em 1.2em
+  border-left: .3em solid $cyan
+  background: reduce(6)
+
+.button
+  display: inline-block
+  padding: .5em 1.2em
+  border-radius: .3em
+  background: $teal
+  color: #fff !important
+  font-weight: 600
+  text-decoration: none
+  &:hover
+    background: darken($teal, 8%)
+  &.secondary
+    background: transparent
+    color: $teal !important
+    border: 2px solid $teal
+    &:hover
+      background: $teal
+      color: #fff !important
+  @media (prefers-color-scheme: dark)
+    background: $cyan
+    color: $teal-deep !important
+    &:hover
+      background: lighten($cyan, 10%)
+    &.secondary
+      background: transparent
+      color: $cyan !important
+      border-color: $cyan
+      &:hover
+        background: $cyan
+        color: $teal-deep !important
+
+.worksheet
+  margin: 1.5em 0
+  padding: 1em 1.2em
+  border: 2px solid $teal
+  border-radius: .4em
+  h3
+    margin-top: 0
+  .button
+    margin: .3em .5em .3em 0
+
+.tutorial-list
+  list-style: none
+  padding: 0
+  li
+    padding: .5em 0
+    border-bottom: 1px solid reduce(20)
+
+.chapters
+  list-style: none
+  padding: 0
+  li
+    padding: .15em 0

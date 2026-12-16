@@ -1,18 +1,24 @@
 ---
 ---
 
-@import index, font, basic, layout, classes
+@import palette, index, font, basic, layout, classes, tutorials
 
 html
-  background: lighten($dark, 70%)
+  background: #E3EDEE
   padding: 0 calc(38% - 22em)
 
 body
-  box-shadow: 0 0 .3em lighten($dark, 65%)
+  box-shadow: 0 0 .3em rgba(2, 61, 66, .25)
 
-body > header, body > footer
-  background: lighten($dark, 5%)
-  color: $light
+body > header
+  background: $teal
+  color: #fff
+  border-bottom: .25em solid $cyan
+
+body > footer
+  background: $teal
+  color: #fff
+  border-top: .25em solid $lime
 
 @media (min-width: 32em)
   body > header, body > article, body > footer
