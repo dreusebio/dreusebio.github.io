@@ -34,8 +34,8 @@ external:                  # shows a footer with social links - for available ic
   
 collections:
   tutorials:
-  output: true
-  permalink: /tutorials/:name/
+    output: true
+    permalink: /tutorials/:name/
 
 comments:
 #  disqus_shortname: ""    # see https://disqus.com/
@@ -51,7 +51,7 @@ plugins:
   - jekyll-sitemap
 
 defaults:
-     - scope: {path: "assets"}
-       values: {sitemap: false}
-     - scope: {path: "google96a2ded7260df509.html"}
-       values: {sitemap: false}
+  - scope: {path: "assets"}
+    values: {sitemap: false}
+  - scope: {path: "google96a2ded7260df509.html"}
+    values: {sitemap: false}

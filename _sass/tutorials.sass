@@ -18,32 +18,37 @@
 .series-pill
   display: inline-block
   padding: .15em .8em
-  border-radius: 2em
+  border-radius: .5em
   font-size: .85em
-  font-weight: 600
-  background: $purple-deep
+  font-weight: 700
+  letter-spacing: .03em
+  text-transform: uppercase
+  // Badge colours match the YouTube thumbnails (see brand guide).
+  background: $purple
   color: #fff
   &[data-series="biostatistics"]
-    background: $yellow
+    background: $pink
     color: $teal-deep
   &[data-series="bioinformatics"]
     background: $cyan
     color: $teal-deep
   &[data-series="krok-2"]
-    background: $lime
+    background: $yellow
     color: $teal-deep
   &[data-series="family-medicine"]
-    background: #FF8FA3
+    background: $orange
     color: $teal-deep
 
+// Episode circle: purple fill, yellow ring, like the thumbnails
 .ep-badge
   display: inline-block
-  padding: .15em .7em
+  padding: .1em .7em
   border-radius: 2em
   font-size: .85em
-  font-weight: 600
-  background: $teal
+  font-weight: 700
+  background: $purple-deep
   color: #fff
+  border: .2em solid $yellow
 
 .stamp
   display: inline-block
