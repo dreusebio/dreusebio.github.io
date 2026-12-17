@@ -10,3 +10,8 @@ chapters:
 ---
 
 Checking on the mini dataset and walking through Scripts 00 and 01 using outputs from a previous run.
+
+## Key takeaways
+
+- Check that the dataset is complete and in the expected format before running any analysis script.
+- Scripts 00 and 01 set up the project and prepare the data that the later Comethyl steps use.

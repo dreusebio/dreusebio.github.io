@@ -10,3 +10,9 @@ chapters:
 ---
 
 Generating a chr22 mini dataset to run Comethyl on, with an introduction to SLURM job submission using sbatch.
+
+## Key takeaways
+
+- A small test dataset lets you check the whole pipeline in minutes before running it on the full data.
+- On an HPC cluster, you submit work as a SLURM job with an sbatch script instead of running it on the login node.
+- The sbatch script sets the resources the job needs, such as CPUs, memory and time.

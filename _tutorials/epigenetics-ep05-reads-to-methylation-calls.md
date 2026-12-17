@@ -16,3 +16,9 @@ chapters:
 ---
 
 How bisulfite reads become one methylation value per CpG: clean, align, check, deduplicate and count, with real QC reports. Mnemonic: Clever Analysts Check Data Carefully.
+
+## Key takeaways
+
+- The pipeline has 5 steps: clean, align, check, deduplicate and count.
+- Bisulfite reads need a 3-letter aligner such as Bismark, because most Cs have become Ts.
+- Check conversion efficiency and M-bias before counting, and remove PCR duplicates so one molecule is not counted twice.

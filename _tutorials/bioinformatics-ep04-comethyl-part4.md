@@ -10,3 +10,8 @@ chapters:
 ---
 
 The mini dataset is finished: running Scripts 00 and 01 live, alongside previous outputs, to build the BSseq object and filter CpGs.
+
+## Key takeaways
+
+- This part continues the walkthrough of scripts 00 and 01, step by step.
+- Check each script's output before moving on, so errors are caught early.

@@ -10,3 +10,9 @@ chapters:
 ---
 
 How DNA methylation works at CpG sites, and what differentially methylated regions are and why studies look for them.
+
+## Key takeaways
+
+- In mammals, DNA methylation happens mostly at CpG sites, where a C is followed by a G.
+- Methylation of a gene's promoter is usually linked to that gene being switched off.
+- A differentially methylated region (DMR) is a stretch of DNA where methylation differs between groups; regions are more robust than single CpGs.
