@@ -20,7 +20,7 @@ navigation:                # accepts {file, title, url, icon, sidebaricon}
   - {file: "index.md", title: "Home"}
   - {file: "CV.md", title: "CV"}
   - {file: "tutorials.md", title: "Tutorials"}
-  - {title: "Lab", url: "https://mmi-lab.ucdavis.edu/"}
+  - {title: "Lab", url: "https://mmi-lab.ucdavis.edu/people/george-kuodza"}
 
 
 external:                  # shows a footer with social links - for available icons see fontawesome.com/icons
