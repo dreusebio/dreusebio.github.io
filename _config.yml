@@ -29,6 +29,7 @@ external:                  # shows a footer with social links - for available ic
   - {title: LinkedIn, icon: linkedin, url: "https://www.linkedin.com/in/george-eusebio-kuodza-89178314b/"}
   - {title: YouTube, icon: youtube, url: "https://www.youtube.com/@DrGeorgeEusebioKuodza"}
   - {title: ORCID, icon: orcid, url: "https://orcid.org/0000-0003-4889-0172"}
+  - {title: Google Scholar, icon: google-scholar, url: "https://scholar.google.com/citations?user=hs_xRRIAAAAJ&hl=en"}
   - {title: Twitter, icon: twitter, url: "https://x.com/GKuodza"}
   - {title: Bluesky, icon: user, url: "https://bsky.app/profile/gekuodza.bsky.social"}
   
