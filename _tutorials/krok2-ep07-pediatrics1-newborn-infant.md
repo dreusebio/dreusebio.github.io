@@ -3,11 +3,12 @@ layout: tutorial
 title: "Krok 2 Pediatrics: Newborn & Infant | Cases from 2007–2026 Booklets"
 series: Krok 2
 episode: 7
-video_id: XXXXXXXXXXX      # not on YouTube yet
-published: false           # set to true once video_id is filled in
+video_id: GQfd2kSwi3o
+published: true
 worksheet: /assets/worksheets/krok2-pediatrics1.pdf
 # answer_key: the answer key is the last page of the worksheet
 description: "11 newborn and infant concepts that keep coming back in the Krok 2 booklets from 2007 to 2026, plus a rapid review of 16 more. Cases are paraphrased; options use the booklet wording in shuffled order."
+image: https://i.ytimg.com/vi/GQfd2kSwi3o/hqdefault.jpg
 chapters:
   - {time: "0:00", seconds: 0, title: "Intro: how this episode works"}
   - {time: "1:09", seconds: 69, title: "Concept 1: term, but growth-restricted"}
