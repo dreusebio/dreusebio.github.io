@@ -5,6 +5,8 @@ series: Epigenetics
 episode: 3
 video_id: wgyRb7LjTCg
 published: true
+description: "How bisulfite conversion turns methylation into a sequence difference, and how whole-genome bisulfite sequencing (WGBS) reads it genome-wide."
+image: https://i.ytimg.com/vi/wgyRb7LjTCg/hqdefault.jpg
 chapters:
   - {time: "0:00", seconds: 0, title: "Why sequencing can't see methylation"}
   - {time: "0:41", seconds: 41, title: "CpGs and 5mC, a quick recap"}

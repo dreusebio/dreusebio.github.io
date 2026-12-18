@@ -5,6 +5,8 @@ series: Bioinformatics
 episode: 4
 video_id: GeabStDzOgQ
 published: true
+description: "The mini dataset is finished: running Scripts 00 and 01 live, alongside previous outputs, to build the BSseq object and filter CpGs."
+image: https://i.ytimg.com/vi/GeabStDzOgQ/hqdefault.jpg
 chapters:
   - {time: "0:00", seconds: 0, title: "Intro"}
 ---

@@ -50,6 +50,20 @@ url: "https://dreusebio.github.io"
 plugins:
   - jekyll-feed
   - jekyll-sitemap
+  - jekyll-seo-tag
+
+# Used by jekyll-seo-tag for Google and link previews
+social:
+  name: "Dr George Eusebio Kuodza"
+  links:
+    - "https://www.youtube.com/@DrGeorgeEusebioKuodza"
+    - "https://github.com/dreusebio"
+    - "https://www.linkedin.com/in/george-eusebio-kuodza-89178314b/"
+    - "https://orcid.org/0000-0003-4889-0172"
+    - "https://bsky.app/profile/gekuodza.bsky.social"
+    - "https://x.com/GKuodza"
+twitter:
+  username: GKuodza
 
 defaults:
   - scope: {path: "assets"}

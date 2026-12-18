@@ -5,6 +5,8 @@ series: Bioinformatics
 episode: 2
 video_id: xK6obTbSHkk
 published: true
+description: "Generating a chr22 mini dataset to run Comethyl on, with an introduction to SLURM job submission using sbatch."
+image: https://i.ytimg.com/vi/xK6obTbSHkk/hqdefault.jpg
 chapters:
   - {time: "0:00", seconds: 0, title: "Intro"}
 ---

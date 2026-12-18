@@ -5,6 +5,8 @@ series: Family Medicine
 episode: 2
 video_id: GmKiQNZ3YDE
 published: true
+description: "Causes, symptoms, iron studies (ferritin, TIBC) and treatment of iron deficiency anaemia."
+image: https://i.ytimg.com/vi/GmKiQNZ3YDE/hqdefault.jpg
 chapters:
   - {time: "0:00", seconds: 0, title: "Introduction"}
   - {time: "0:45", seconds: 45, title: "How the body uses and stores iron"}

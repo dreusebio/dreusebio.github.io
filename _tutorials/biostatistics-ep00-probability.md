@@ -5,6 +5,8 @@ series: Biostatistics
 episode: 0
 video_id: NjRQ34OHZrM
 published: true
+description: "The addition and multiplication rules of probability, and what independence means, as a foundation for medical statistics."
+image: https://i.ytimg.com/vi/NjRQ34OHZrM/hqdefault.jpg
 chapters:
   - {time: "0:00", seconds: 0, title: "Introduction"}
   - {time: "0:21", seconds: 21, title: "What is Probability?"}

@@ -5,6 +5,8 @@ series: Epigenetics
 episode: 2
 video_id: wr6UKOjosEE
 published: true
+description: "How DNA methylation works at CpG sites, and what differentially methylated regions are and why studies look for them."
+image: https://i.ytimg.com/vi/wr6UKOjosEE/hqdefault.jpg
 chapters:
   - {time: "0:00", seconds: 0, title: "Intro"}
 ---

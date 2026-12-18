@@ -5,6 +5,8 @@ series: Family Medicine
 episode: 1
 video_id: junFruKQWI0
 published: true
+description: "Communication skills for medical students: open questions, active listening and empathy in the consultation."
+image: https://i.ytimg.com/vi/junFruKQWI0/hqdefault.jpg
 chapters:
   - {time: "0:00", seconds: 0, title: "Introduction"}
   - {time: "0:26", seconds: 26, title: "Objectives"}

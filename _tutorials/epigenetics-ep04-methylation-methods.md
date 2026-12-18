@@ -5,6 +5,8 @@ series: Epigenetics
 episode: 4
 video_id: KLBrO1jElH4
 published: true
+description: "A side-by-side comparison of 4 ways to measure DNA methylation: arrays, WGBS, EM-seq and Nanopore, and when to choose each."
+image: https://i.ytimg.com/vi/KLBrO1jElH4/hqdefault.jpg
 chapters:
   - {time: "0:00", seconds: 0, title: "Intro: four ways to read DNA methylation"}
   - {time: "0:47", seconds: 47, title: "Methylation arrays (EPIC)"}

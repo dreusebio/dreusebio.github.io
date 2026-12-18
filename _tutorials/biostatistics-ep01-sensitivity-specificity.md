@@ -5,6 +5,8 @@ series: Biostatistics
 episode: 1
 video_id: zCEylyfDfd8
 published: true
+description: "Why a positive mammogram does not mean a 90% chance of cancer: sensitivity, specificity, and positive and negative predictive values."
+image: https://i.ytimg.com/vi/zCEylyfDfd8/hqdefault.jpg
 chapters:
   - {time: "0:00", seconds: 0, title: "Your mammogram is positive. Now what?"}
   - {time: "1:00", seconds: 60, title: "The 2×2 table"}

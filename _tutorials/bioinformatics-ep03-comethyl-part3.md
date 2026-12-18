@@ -5,6 +5,8 @@ series: Bioinformatics
 episode: 3
 video_id: VnYApn6RRlU
 published: true
+description: "Checking on the mini dataset and walking through Scripts 00 and 01 using outputs from a previous run."
+image: https://i.ytimg.com/vi/VnYApn6RRlU/hqdefault.jpg
 chapters:
   - {time: "0:00", seconds: 0, title: "Intro"}
 ---

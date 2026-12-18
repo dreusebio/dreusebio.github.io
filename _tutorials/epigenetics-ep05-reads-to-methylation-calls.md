@@ -5,6 +5,7 @@ series: Epigenetics
 episode: 5
 video_id: XXXXXXXXXXX      # not on YouTube yet
 published: false           # set to true once video_id is filled in
+description: "How bisulfite reads become one methylation value per CpG: clean, align, check, deduplicate and count, with real QC reports. Mnemonic: Clever Analysts Check Data Carefully."
 chapters:
   - {time: "0:00", seconds: 0, title: "Intro: from reads to one number per CpG"}
   - {time: "0:49", seconds: 49, title: "Step 1: Clean (trimming, read quality, GC content, contamination screen)"}

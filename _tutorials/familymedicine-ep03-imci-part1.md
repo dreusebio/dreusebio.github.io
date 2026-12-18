@@ -5,6 +5,8 @@ series: Family Medicine
 episode: 3
 video_id: UEJHr8zqURY
 published: true
+description: "Integrated Management of Childhood Illness (IMCI): assessing the sick child and young infant, danger signs and the colour-coded classification."
+image: https://i.ytimg.com/vi/UEJHr8zqURY/hqdefault.jpg
 chapters:
   - {time: "0:00", seconds: 0, title: "Introduction: what IMCI is"}
   - {time: "0:50", seconds: 50, title: "Why IMCI was created"}
